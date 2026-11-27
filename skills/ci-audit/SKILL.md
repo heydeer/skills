@@ -1,6 +1,6 @@
 ---
 name: ci-audit
-description: Audit this repository's CI for speed and cost. Measures recent GitHub Actions runs with a bundled read-only script, reports what could be saved each month with and without switching runners, and makes the fixes the user picks as small PRs. Runs only when the user invokes it.
+description: Finds ways to make this repository's CI faster and cheaper. Reads recent GitHub Actions runs with a read-only script, shows how much could be saved each month with and without switching runners, and makes the fixes the user picks as small pull requests. Runs only when the user asks for it.
 disable-model-invocation: true
 ---
 

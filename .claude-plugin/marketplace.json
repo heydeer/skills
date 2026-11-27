@@ -9,7 +9,7 @@
     {
       "name": "heydeer",
       "source": "./",
-      "description": "HeyDeer's agent skills: review your changes with HeyDeer before you push and work through its review on the pull request, and audit your CI for speed and cost.",
+      "description": "Review your code with HeyDeer and fix what it finds. Also find ways to make your CI faster and cheaper.",
       "category": "development"
     }
   ]

@@ -5,8 +5,8 @@ Code, Codex, Cursor and any other agent that loads skills.
 
 | Skill | For | What it does |
 |---|---|---|
-| [`ci-audit`](#ci-audit) | Everyone | Audits your repository's CI for speed and cost, tells you what you could save each month, and makes the fixes you pick |
-| [`heydeer`](#heydeer) | HeyDeer users | Reviews your changes with HeyDeer before you push, fixes the findings, and works through HeyDeer's review on the pull request |
+| [`ci-audit`](#ci-audit) | Everyone | Finds ways to make your CI faster and cheaper, shows what you could save each month, and makes the fixes you pick |
+| [`heydeer`](#heydeer) | HeyDeer users | Reviews your code with HeyDeer before you push and fixes what it finds |
 
 Install a skill by name:
 
@@ -210,8 +210,8 @@ These need a GitHub repository with [HeyDeer](https://heydeer.ai) installed.
 
 ### heydeer
 
-Lets your coding agent review its own changes with HeyDeer before it pushes,
-instead of waiting for the pull request.
+Your coding agent reviews its changes with HeyDeer before it pushes, so
+problems get fixed before the pull request.
 
 ```bash
 npx skills@latest add heydeer/skills --skill heydeer
@@ -220,13 +220,11 @@ npx skills@latest add heydeer/skills --skill heydeer
 Then ask for a review as usual, such as "review my changes before I push".
 Your agent:
 
-- runs `heydeer review` on the branch and its uncommitted changes, with a
-  description of what the changes are meant to do
-- fixes the findings it agrees with, and brings the others to you
-- reviews again until nothing is left, then opens the pull request when you
-  ask, so HeyDeer doesn't review the same code twice
-- on the pull request, reads HeyDeer's review, fixes or declines findings, and
-  asks you before posting anything under your name
+- runs `heydeer review` on your changes
+- fixes what it agrees with and asks you about the rest
+- reviews again until nothing is left, and opens the pull request when you ask
+- on the pull request, fixes or declines HeyDeer's findings, and asks you
+  before posting anything under your name
 
 #### Requirements
 
@@ -244,6 +242,6 @@ registered in Singapore. Contact: hey@heydeer.ai
 
 MIT. Copyright (c) 2026 ETOILEE PTE. LTD.
 
-The license doesn't cover the HeyDeer name and logo, including
-`assets/icon.svg`. See the [brand guidelines](https://heydeer.ai/brand) for
-how to refer to HeyDeer.
+The license doesn't cover the HeyDeer name and logo, including the icons in
+`assets/`. See the [brand guidelines](https://heydeer.ai/brand) for how to
+refer to HeyDeer.
