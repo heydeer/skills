@@ -27,9 +27,10 @@
       "Write"
     ],
     "websiteURL": "https://heydeer.ai",
+    "supportURL": "https://heydeer.ai/contact",
     "privacyPolicyURL": "https://heydeer.ai/privacy",
     "termsOfServiceURL": "https://heydeer.ai/terms",
-    "brandColor": "#FFCF33",
+    "brandColor": "#292824",
     "composerIcon": "./assets/icon.svg",
     "logo": "./assets/icon.svg",
     "defaultPrompt": [
