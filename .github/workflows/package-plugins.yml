@@ -18,12 +18,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Check the plugins' copies of the skills
+      - name: Check the plugins' copies
         run: |
           scripts/sync-plugins.sh
           if [ -n "$(git status --porcelain -- plugins)" ]; then
             git status --short -- plugins
-            echo "::error::plugins/ differs from skills/. Run scripts/sync-plugins.sh and commit the result."
+            echo "::error::plugins/ differs from skills/, assets/ or LICENSE. Run scripts/sync-plugins.sh and commit the result."
             exit 1
           fi
       - run: |
