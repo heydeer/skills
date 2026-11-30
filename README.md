@@ -221,9 +221,10 @@ permission if it's missing. On the pull request it uses the
 
 ## Contributing
 
-Edit skills in `skills/`. Each plugin in `plugins/` keeps its own copy, because
-the tools load only files inside the plugin's folder. Turn on the pre-commit
-hook once, and it updates the copies on every commit:
+Edit skills in `skills/` and icons in `assets/`. Each plugin in `plugins/`
+keeps its own copy, because the tools load only files inside the plugin's
+folder. Turn on the pre-commit hook once, and it updates the copies on every
+commit:
 
 ```bash
 git config core.hooksPath .githooks
@@ -239,5 +240,5 @@ registered in Singapore. Contact: hey@heydeer.ai
 MIT. Copyright (c) 2026 ETOILEE PTE. LTD.
 
 The license doesn't cover the HeyDeer name and logo, including the icons in
-`plugins/*/assets/`. See the [brand guidelines](https://heydeer.ai/brand) for how to
-refer to HeyDeer.
+`assets/` and their copies in `plugins/`. See the
+[brand guidelines](https://heydeer.ai/brand) for how to refer to HeyDeer.
