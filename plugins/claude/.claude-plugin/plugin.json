@@ -6,8 +6,13 @@
     "name": "HeyDeer",
     "url": "https://heydeer.ai"
   },
-  "homepage": "https://github.com/heydeer/skills",
+  "homepage": "https://heydeer.ai",
   "repository": "https://github.com/heydeer/skills",
+  "documentationUrl": "https://heydeer.ai/docs/cli",
+  "supportUrl": "https://heydeer.ai/contact",
+  "privacyPolicyUrl": "https://heydeer.ai/privacy",
+  "termsOfServiceUrl": "https://heydeer.ai/terms",
+  "icon": "./assets/icon.png",
   "license": "MIT",
   "keywords": [
     "code-review",

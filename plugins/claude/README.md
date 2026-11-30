@@ -17,6 +17,15 @@ A GitHub repository with HeyDeer installed, and the
 [HeyDeer CLI](https://heydeer.ai/docs/cli) signed in with `heydeer login`.
 Claude installs the CLI with your permission if it's missing.
 
+## Data
+
+`heydeer review` sends the changes on your branch, and Claude's description of
+them, to HeyDeer. HeyDeer keeps each review in your workspace's history, which
+may include code excerpts. See [Security](https://heydeer.ai/security#retention)
+and the [privacy policy](https://heydeer.ai/privacy).
+
+On the pull request, Claude reads HeyDeer's comments through the `gh` CLI.
+
 ## License
 
 MIT. The license doesn't cover the HeyDeer name and logo, including the icon
