@@ -3,11 +3,10 @@
   "name": "heydeer",
   "displayName": "HeyDeer",
   "version": "0.1.0",
-  "description": "Review your code with HeyDeer and fix what it finds. Also find ways to make your CI faster and cheaper.",
+  "description": "Review your code with HeyDeer before you push, and fix what it finds.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
-    "Review my changes with HeyDeer before I push",
-    "Audit this repository's CI and tell me what we could save each month"
+    "Review my changes with HeyDeer before I push"
   ],
   "author": {
     "name": "HeyDeer",
@@ -16,5 +15,5 @@
   "homepage": "https://github.com/heydeer/skills",
   "repository": "https://github.com/heydeer/skills",
   "license": "MIT",
-  "keywords": ["code-review", "pull-requests", "github", "heydeer", "ci"]
+  "keywords": ["code-review", "pull-requests", "github", "heydeer"]
 }

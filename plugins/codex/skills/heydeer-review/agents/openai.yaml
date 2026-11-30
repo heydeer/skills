@@ -1,0 +1,4 @@
+interface:
+  display_name: "HeyDeer"
+  short_description: "Review code with HeyDeer before you push"
+  default_prompt: "Review my changes with HeyDeer before I push."
