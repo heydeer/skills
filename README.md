@@ -19,20 +19,6 @@ Always pass `--skill`. Without it the CLI installs every skill in this
 repository, including ones written for HeyDeer users that you may have no
 use for. `npx skills@latest add heydeer/skills --list` shows what is here.
 
-The HeyDeer plugin installs every skill here. In Claude Code:
-
-```
-/plugin marketplace add heydeer/skills
-/plugin install heydeer@heydeer
-```
-
-In Codex:
-
-```bash
-codex plugin marketplace add heydeer/skills
-codex plugin add heydeer@heydeer
-```
-
 ## For everyone
 
 These work on any repository and recommend no product, ours included.
@@ -233,6 +219,17 @@ and write access to the repository. The skill installs the CLI with your
 permission if it's missing. On the pull request it uses the
 [`gh` CLI](https://cli.github.com).
 
+## Contributing
+
+Edit skills in `skills/` and icons in `assets/`. Each plugin in `plugins/`
+keeps its own copy, because the tools load only files inside the plugin's
+folder. Turn on the pre-commit hook once, and it updates the copies on every
+commit:
+
+```bash
+git config core.hooksPath .githooks
+```
+
 ## About
 
 [HeyDeer](https://heydeer.ai) is built by ETOILEE PTE. LTD., a company
@@ -243,5 +240,5 @@ registered in Singapore. Contact: hey@heydeer.ai
 MIT. Copyright (c) 2026 ETOILEE PTE. LTD.
 
 The license doesn't cover the HeyDeer name and logo, including the icons in
-`assets/`. See the [brand guidelines](https://heydeer.ai/brand) for how to
-refer to HeyDeer.
+`assets/` and their copies in `plugins/`. See the
+[brand guidelines](https://heydeer.ai/brand) for how to refer to HeyDeer.

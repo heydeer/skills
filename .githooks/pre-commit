@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+scripts/sync-plugins.sh
+git add plugins/*/skills plugins/*/assets plugins/*/LICENSE

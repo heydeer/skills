@@ -1,0 +1,17 @@
+{
+  "name": "heydeer",
+  "owner": {
+    "name": "HeyDeer",
+    "email": "hey@heydeer.ai"
+  },
+  "metadata": {
+    "description": "HeyDeer's plugin for Cursor."
+  },
+  "plugins": [
+    {
+      "name": "heydeer",
+      "source": "plugins/cursor",
+      "description": "Review your code with HeyDeer before you push, and fix what it finds."
+    }
+  ]
+}

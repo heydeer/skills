@@ -1,7 +1,7 @@
 {
   "name": "heydeer",
   "version": "0.1.0",
-  "description": "Review your code with HeyDeer and fix what it finds. Also find ways to make your CI faster and cheaper.",
+  "description": "Review your code with HeyDeer before you push, and fix what it finds.",
   "author": {
     "name": "HeyDeer",
     "url": "https://heydeer.ai"
@@ -13,14 +13,13 @@
     "code-review",
     "pull-requests",
     "github",
-    "heydeer",
-    "ci"
+    "heydeer"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "HeyDeer",
     "shortDescription": "AI code review before you push",
-    "longDescription": "Review your code with HeyDeer and fix what it finds. Also find ways to make your CI faster and cheaper.",
+    "longDescription": "Review your code with HeyDeer before you push, and fix what it finds.",
     "developerName": "HeyDeer",
     "category": "Developer Tools",
     "capabilities": [
@@ -34,8 +33,7 @@
     "composerIcon": "./assets/icon.svg",
     "logo": "./assets/icon.svg",
     "defaultPrompt": [
-      "Review my changes with HeyDeer before I push",
-      "Audit this repository's CI and tell me what we could save each month"
+      "Review my changes with HeyDeer before I push"
     ]
   }
 }
