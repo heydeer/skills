@@ -1,6 +1,6 @@
 interface:
   display_name: "CI audit"
-  short_description: "What your CI could save each month, and the fixes you pick"
+  short_description: "Make your CI faster and cheaper"
   default_prompt: "Audit this repository's CI and tell me what we could save each month."
 
 policy:
