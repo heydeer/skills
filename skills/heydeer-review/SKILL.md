@@ -1,5 +1,5 @@
 ---
-name: heydeer
+name: heydeer-review
 description: Reviews code with HeyDeer before it's pushed, fixes what HeyDeer finds, and handles HeyDeer's comments on pull requests. Use it in a repository that uses HeyDeer when the user asks for a code review, wants to check their work before pushing or opening a pull request, asks about HeyDeer's comments or check on a pull request, or mentions HeyDeer.
 license: MIT
 compatibility: Requires the heydeer CLI, git and network access, in a GitHub repository with HeyDeer installed.

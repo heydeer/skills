@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "heydeer",
+  "displayName": "HeyDeer",
+  "version": "0.1.0",
+  "description": "Review your code with HeyDeer and fix what it finds. Also find ways to make your CI faster and cheaper.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Review my changes with HeyDeer before I push",
+    "Audit this repository's CI and tell me what we could save each month"
+  ],
+  "author": {
+    "name": "HeyDeer",
+    "url": "https://heydeer.ai"
+  },
+  "homepage": "https://github.com/heydeer/skills",
+  "repository": "https://github.com/heydeer/skills",
+  "license": "MIT",
+  "keywords": ["code-review", "pull-requests", "github", "heydeer", "ci"]
+}
