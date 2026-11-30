@@ -220,10 +220,10 @@ and write access to the repository. On the pull request it uses the
 
 ## Contributing
 
-Edit skills in `skills/` and icons in `assets/`. Each plugin in `plugins/`
-keeps its own copy, because the tools load only files inside the plugin's
-folder. Turn on the pre-commit hook once, and it updates the copies on every
-commit:
+Edit skills in `skills/`, and icons and the plugin README in `assets/`. Each
+plugin in `plugins/` keeps its own copy, because the tools load only files
+inside the plugin's folder. Turn on the pre-commit hook once, and it updates
+the copies on every commit:
 
 ```bash
 git config core.hooksPath .githooks

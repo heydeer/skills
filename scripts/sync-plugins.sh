@@ -1,8 +1,8 @@
 #!/bin/sh
 # Each tool loads only the files inside its plugin's folder, so every plugin in
-# plugins/ carries copies of its skills, icon and license. skills/ and assets/
-# are the source: edit there and stage the change; the pre-commit hook then runs
-# this script.
+# plugins/ carries copies of its skills, icon, README and license. skills/ and
+# assets/ are the source: edit there and stage the change; the pre-commit hook
+# then runs this script.
 set -eu
 cd "$(git rev-parse --show-toplevel)"
 
@@ -23,6 +23,7 @@ sync() {
     done
   done
   git show :LICENSE > "$plugin/LICENSE"
+  git show :assets/plugin-README.md > "$plugin/README.md"
   mkdir -p "$plugin/assets"
   git show ":assets/$icon" > "$plugin/assets/$icon"
 }

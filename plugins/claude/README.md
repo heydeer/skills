@@ -1,9 +1,10 @@
-# HeyDeer for Claude
+# HeyDeer
 
-Claude reviews its changes with [HeyDeer](https://heydeer.ai) before it pushes,
-so problems get fixed before the pull request.
+Your coding agent reviews its changes with [HeyDeer](https://heydeer.ai) before
+it pushes, so problems get fixed before the pull request.
 
-Ask for a review as usual, such as "review my changes before I push". Claude:
+Ask for a review as usual, such as "review my changes before I push". Your
+agent:
 
 - runs `heydeer review` on your changes
 - fixes what it agrees with and asks you about the rest
@@ -18,12 +19,13 @@ A GitHub repository with HeyDeer installed, and the
 
 ## Data
 
-`heydeer review` sends the changes on your branch, and Claude's description of
-them, to HeyDeer. HeyDeer keeps each review in your workspace's history, which
-may include code excerpts. See [Security](https://heydeer.ai/security#retention)
-and the [privacy policy](https://heydeer.ai/privacy).
+`heydeer review` sends the changes on your branch, and your agent's
+description of them, to HeyDeer. HeyDeer keeps each review in your workspace's
+history, which may include code excerpts. See
+[Security](https://heydeer.ai/security#retention) and the
+[privacy policy](https://heydeer.ai/privacy).
 
-On the pull request, Claude reads HeyDeer's comments through the `gh` CLI.
+On the pull request, your agent reads HeyDeer's comments through the `gh` CLI.
 
 ## License
 
