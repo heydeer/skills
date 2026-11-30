@@ -215,8 +215,7 @@ Your agent:
 #### Requirements
 
 The [HeyDeer CLI](https://heydeer.ai/docs/cli), signed in with `heydeer login`,
-and write access to the repository. The skill installs the CLI with your
-permission if it's missing. On the pull request it uses the
+and write access to the repository. On the pull request it uses the
 [`gh` CLI](https://cli.github.com).
 
 ## Contributing

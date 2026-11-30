@@ -12,10 +12,9 @@ the review and prints the findings. Nothing is posted to GitHub.
 
 ## Before the first review
 
-- Run `heydeer --version`. If the CLI is missing, ask the user before
-  installing it. https://heydeer.ai/docs/cli#install has the install script
-  for macOS and Linux, and the `heydeer` npm package works anywhere with
-  Node.js 22 or later.
+- Run `heydeer --version`. If the CLI is missing, stop and ask the user to
+  install it as https://heydeer.ai/docs/cli#install describes. Don't install
+  it yourself.
 - Run `heydeer status`. If the CLI isn't signed in, run `heydeer login` and show
   the user the link and code it prints. The user approves the sign-in in their
   browser; the command finishes once they do, so run it in the background if

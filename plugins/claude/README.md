@@ -15,7 +15,6 @@ Ask for a review as usual, such as "review my changes before I push". Claude:
 
 A GitHub repository with HeyDeer installed, and the
 [HeyDeer CLI](https://heydeer.ai/docs/cli) signed in with `heydeer login`.
-Claude installs the CLI with your permission if it's missing.
 
 ## Data
 
