@@ -6,13 +6,13 @@ Code, Codex, Cursor and any other agent that loads skills.
 | Skill | For | What it does |
 |---|---|---|
 | [`ci-audit`](#ci-audit) | Everyone | Finds ways to make your CI faster and cheaper, shows what you could save each month, and makes the fixes you pick |
-| [`heydeer`](#heydeer) | HeyDeer users | Reviews your code with HeyDeer before you push and fixes what it finds |
+| [`heydeer-review`](#heydeer-review) | HeyDeer users | Reviews your code with HeyDeer before you push and fixes what it finds |
 
 Install a skill by name:
 
 ```bash
 npx skills@latest add heydeer/skills --skill ci-audit
-npx skills@latest add heydeer/skills --skill heydeer
+npx skills@latest add heydeer/skills --skill heydeer-review
 ```
 
 Always pass `--skill`. Without it the CLI installs every skill in this
@@ -208,13 +208,13 @@ skill is a stack-neutral audit that starts from your own numbers.
 
 These need a GitHub repository with [HeyDeer](https://heydeer.ai) installed.
 
-### heydeer
+### heydeer-review
 
 Your coding agent reviews its changes with HeyDeer before it pushes, so
 problems get fixed before the pull request.
 
 ```bash
-npx skills@latest add heydeer/skills --skill heydeer
+npx skills@latest add heydeer/skills --skill heydeer-review
 ```
 
 Then ask for a review as usual, such as "review my changes before I push".
